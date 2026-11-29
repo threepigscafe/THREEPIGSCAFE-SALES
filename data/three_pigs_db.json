@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:02:30.728Z",
+  "updatedAt": "2026-11-29T02:02:33.225Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-11-29",
@@ -556,12 +556,15 @@
       "id": "sop-1795112152627",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "จัดเตรียมถุงดำจัดเตรียมถุงดำในถังขยะและที่ทิ้งกากกาแฟ",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:40 น.",
       "startTime": "08:40",
       "frequency": "daily",
-      "sortOrder": 14
+      "sortOrder": 14,
+      "completedAt": "09:02 น.",
+      "completedBy": "ohm",
+      "completedDate": "2026-11-29"
     },
     {
       "id": "sop-1795112207621",
@@ -3534,7 +3537,7 @@
     "2026-11-29": {
       "date": "2026-11-29",
       "totalTasks": 21,
-      "completedTasks": 8,
+      "completedTasks": 9,
       "isFullyCompleted": false,
       "items": [
         {
@@ -3742,12 +3745,15 @@
           "id": "sop-1795112152627",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "จัดเตรียมถุงดำจัดเตรียมถุงดำในถังขยะและที่ทิ้งกากกาแฟ",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:40 น.",
           "startTime": "08:40",
           "frequency": "daily",
-          "sortOrder": 14
+          "sortOrder": 14,
+          "completedAt": "09:02 น.",
+          "completedBy": "ohm",
+          "completedDate": "2026-11-29"
         },
         {
           "id": "sop-1795112207621",
@@ -3808,7 +3814,7 @@
           "frequency": "daily"
         }
       ],
-      "updatedAt": "2026-11-29T02:02:27.613Z"
+      "updatedAt": "2026-11-29T02:02:30.976Z"
     }
   },
   "attendanceRecords": [
