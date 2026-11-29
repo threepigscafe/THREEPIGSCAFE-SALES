@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:02:33.225Z",
+  "updatedAt": "2026-11-29T02:14:34.959Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-11-29",
@@ -534,12 +534,15 @@
       "id": "sop-1795112061326",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "ทำความสะอาดอ่างล้างจาน",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:50 น.",
       "startTime": "08:50",
       "frequency": "daily",
-      "sortOrder": 16
+      "sortOrder": 16,
+      "completedAt": "09:14 น.",
+      "completedBy": "ohm",
+      "completedDate": "2026-11-29"
     },
     {
       "id": "sop-1795112103263",
@@ -3537,7 +3540,7 @@
     "2026-11-29": {
       "date": "2026-11-29",
       "totalTasks": 21,
-      "completedTasks": 9,
+      "completedTasks": 10,
       "isFullyCompleted": false,
       "items": [
         {
@@ -3723,12 +3726,15 @@
           "id": "sop-1795112061326",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "ทำความสะอาดอ่างล้างจาน",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:50 น.",
           "startTime": "08:50",
           "frequency": "daily",
-          "sortOrder": 16
+          "sortOrder": 16,
+          "completedAt": "09:14 น.",
+          "completedBy": "ohm",
+          "completedDate": "2026-11-29"
         },
         {
           "id": "sop-1795112103263",
@@ -3814,7 +3820,7 @@
           "frequency": "daily"
         }
       ],
-      "updatedAt": "2026-11-29T02:02:30.976Z"
+      "updatedAt": "2026-11-29T02:14:34.101Z"
     }
   },
   "attendanceRecords": [
