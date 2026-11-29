@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:14:49.007Z",
+  "updatedAt": "2026-11-29T02:15:03.669Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-11-29",
@@ -386,12 +386,15 @@
       "id": "sop-1795110805849",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "เช็ดกระจกบานหน้าร้าน",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:40 น.",
       "startTime": "08:40",
       "frequency": "daily",
-      "sortOrder": 7
+      "sortOrder": 7,
+      "completedAt": "09:15 น.",
+      "completedBy": "ohm",
+      "completedDate": "2026-11-29"
     },
     {
       "id": "sop-1795110864356",
@@ -3549,7 +3552,7 @@
     "2026-11-29": {
       "date": "2026-11-29",
       "totalTasks": 21,
-      "completedTasks": 13,
+      "completedTasks": 14,
       "isFullyCompleted": false,
       "items": [
         {
@@ -3587,12 +3590,15 @@
           "id": "sop-1795110805849",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "เช็ดกระจกบานหน้าร้าน",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:40 น.",
           "startTime": "08:40",
           "frequency": "daily",
-          "sortOrder": 7
+          "sortOrder": 7,
+          "completedAt": "09:15 น.",
+          "completedBy": "ohm",
+          "completedDate": "2026-11-29"
         },
         {
           "id": "sop-1795110864356",
@@ -3838,7 +3844,7 @@
           "frequency": "daily"
         }
       ],
-      "updatedAt": "2026-11-29T02:14:43.546Z"
+      "updatedAt": "2026-11-29T02:15:03.014Z"
     }
   },
   "attendanceRecords": [
