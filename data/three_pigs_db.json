@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:34:54.066Z",
+  "updatedAt": "2026-11-29T11:34:58.325Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-11-29",
@@ -475,14 +475,17 @@
       "id": "sop-1795111691106",
       "category": "บริการ & เตรียมสต็อก (Service & Stock)",
       "task": "เช็กสต๊อก",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:30 น.",
       "startTime": "08:30",
       "frequency": "daily",
       "sopNotes": "สินค้าหรือวัตถุดิบอันไหนขาดให้แจ้ง",
       "sortOrder": 5,
-      "isPinned": true
+      "isPinned": true,
+      "completedAt": "18:34 น.",
+      "completedBy": "ohm",
+      "completedDate": "2026-11-29"
     },
     {
       "id": "sop-1795111804593",
@@ -617,16 +620,13 @@
       "id": "sop-1795112314502",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "ทำความสะอาดและเตรียมอุปกรณ์เตรียมวัตถุดิบสำหรับขายตอนเย็น",
-      "completed": true,
+      "completed": false,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "16:00 น.",
       "startTime": "16:00",
       "frequency": "daily",
       "sortOrder": 1,
-      "isPinned": true,
-      "completedAt": "18:34 น.",
-      "completedBy": "ohm",
-      "completedDate": "2026-11-29"
+      "isPinned": true
     },
     {
       "id": "sop-1795112839206",
@@ -3694,14 +3694,17 @@
           "id": "sop-1795111691106",
           "category": "บริการ & เตรียมสต็อก (Service & Stock)",
           "task": "เช็กสต๊อก",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:30 น.",
           "startTime": "08:30",
           "sopNotes": "สินค้าหรือวัตถุดิบอันไหนขาดให้แจ้ง",
           "frequency": "daily",
           "sortOrder": 5,
-          "isPinned": true
+          "isPinned": true,
+          "completedAt": "18:34 น.",
+          "completedBy": "ohm",
+          "completedDate": "2026-11-29"
         },
         {
           "id": "sop-1795111804593",
@@ -3836,16 +3839,13 @@
           "id": "sop-1795112314502",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "ทำความสะอาดและเตรียมอุปกรณ์เตรียมวัตถุดิบสำหรับขายตอนเย็น",
-          "completed": true,
+          "completed": false,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "16:00 น.",
           "startTime": "16:00",
           "frequency": "daily",
           "sortOrder": 1,
-          "isPinned": true,
-          "completedAt": "18:34 น.",
-          "completedBy": "ohm",
-          "completedDate": "2026-11-29"
+          "isPinned": true
         },
         {
           "id": "sop-1795112970578",
@@ -3874,7 +3874,7 @@
           "completedDate": "2026-11-29"
         }
       ],
-      "updatedAt": "2026-11-29T11:34:53.269Z"
+      "updatedAt": "2026-11-29T11:34:54.734Z"
     }
   },
   "attendanceRecords": [
