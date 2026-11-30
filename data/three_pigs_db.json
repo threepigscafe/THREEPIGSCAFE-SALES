@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:59:41.856Z",
+  "updatedAt": "2026-11-30T01:59:46.314Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-11-30",
@@ -535,23 +535,29 @@
       "id": "sop-1795112026410",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "ทำความสะอาดโต๊ะวางขวด ชั้นวางแก้ว และจัดวางให้เรียบร้อยให้เป็นระเบียบ",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:50 น.",
       "startTime": "08:50",
       "frequency": "daily",
-      "sortOrder": 15
+      "sortOrder": 15,
+      "completedAt": "08:59 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-11-30"
     },
     {
       "id": "sop-1795112061326",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "ทำความสะอาดอ่างล้างจาน",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:50 น.",
       "startTime": "08:50",
       "frequency": "daily",
-      "sortOrder": 16
+      "sortOrder": 16,
+      "completedAt": "08:59 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-11-30"
     },
     {
       "id": "sop-1795112103263",
@@ -568,12 +574,15 @@
       "id": "sop-1795112152627",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "จัดเตรียมถุงดำจัดเตรียมถุงดำในถังขยะและที่ทิ้งกากกาแฟ",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:40 น.",
       "startTime": "08:40",
       "frequency": "daily",
-      "sortOrder": 14
+      "sortOrder": 14,
+      "completedAt": "08:59 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-11-30"
     },
     {
       "id": "sop-1795112207621",
@@ -3864,7 +3873,7 @@
     "2026-11-30": {
       "date": "2026-11-30",
       "totalTasks": 21,
-      "completedTasks": 12,
+      "completedTasks": 15,
       "isFullyCompleted": false,
       "items": [
         {
@@ -4051,23 +4060,29 @@
           "id": "sop-1795112026410",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "ทำความสะอาดโต๊ะวางขวด ชั้นวางแก้ว และจัดวางให้เรียบร้อยให้เป็นระเบียบ",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:50 น.",
           "startTime": "08:50",
           "frequency": "daily",
-          "sortOrder": 15
+          "sortOrder": 15,
+          "completedAt": "08:59 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-11-30"
         },
         {
           "id": "sop-1795112061326",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "ทำความสะอาดอ่างล้างจาน",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:50 น.",
           "startTime": "08:50",
           "frequency": "daily",
-          "sortOrder": 16
+          "sortOrder": 16,
+          "completedAt": "08:59 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-11-30"
         },
         {
           "id": "sop-1795112103263",
@@ -4084,12 +4099,15 @@
           "id": "sop-1795112152627",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "จัดเตรียมถุงดำจัดเตรียมถุงดำในถังขยะและที่ทิ้งกากกาแฟ",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:40 น.",
           "startTime": "08:40",
           "frequency": "daily",
-          "sortOrder": 14
+          "sortOrder": 14,
+          "completedAt": "08:59 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-11-30"
         },
         {
           "id": "sop-1795112207621",
@@ -4150,7 +4168,7 @@
           "frequency": "daily"
         }
       ],
-      "updatedAt": "2026-11-30T01:59:39.931Z"
+      "updatedAt": "2026-11-30T01:59:45.492Z"
     }
   },
   "attendanceRecords": [
