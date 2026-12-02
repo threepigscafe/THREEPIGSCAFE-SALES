@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:10:44.129Z",
+  "updatedAt": "2026-12-02T02:10:48.670Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-12-02",
@@ -355,13 +355,16 @@
       "id": "sop-1795110668398",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "เช็ดทำความสะอาดโต๊ะ เก้าอี้",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:40 น.",
       "startTime": "08:40",
       "frequency": "daily",
       "sopNotes": "เช็ดทำความสะอาดโต๊ะ เก้าอี้ทุกโซนในร้าน",
-      "sortOrder": 6
+      "sortOrder": 6,
+      "completedAt": "09:10 น.",
+      "completedBy": "ohm",
+      "completedDate": "2026-12-02"
     },
     {
       "id": "sop-1795110756199",
@@ -441,14 +444,17 @@
       "id": "sop-1795111609276",
       "category": "เปิดร้าน (Opening)",
       "task": "จัดเตรียมอุปกรณ์สำหรับจัดเตรียมอุปกรณ์สำหรับการขายให้เรียบร้อย",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:30 น.",
       "startTime": "08:30",
       "frequency": "daily",
       "sopNotes": "เมล็ดกาแฟ วัตถุดิบต่างๆ",
       "sortOrder": 4,
-      "isPinned": true
+      "isPinned": true,
+      "completedAt": "09:10 น.",
+      "completedBy": "ohm",
+      "completedDate": "2026-12-02"
     },
     {
       "id": "sop-1795111691106",
@@ -4464,20 +4470,23 @@
     "2026-12-02": {
       "date": "2026-12-02",
       "totalTasks": 21,
-      "completedTasks": 2,
+      "completedTasks": 4,
       "isFullyCompleted": false,
       "items": [
         {
           "id": "sop-1795110668398",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "เช็ดทำความสะอาดโต๊ะ เก้าอี้",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:40 น.",
           "startTime": "08:40",
           "sopNotes": "เช็ดทำความสะอาดโต๊ะ เก้าอี้ทุกโซนในร้าน",
           "frequency": "daily",
-          "sortOrder": 6
+          "sortOrder": 6,
+          "completedAt": "09:10 น.",
+          "completedBy": "ohm",
+          "completedDate": "2026-12-02"
         },
         {
           "id": "sop-1795110756199",
@@ -4557,14 +4566,17 @@
           "id": "sop-1795111609276",
           "category": "เปิดร้าน (Opening)",
           "task": "จัดเตรียมอุปกรณ์สำหรับจัดเตรียมอุปกรณ์สำหรับการขายให้เรียบร้อย",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:30 น.",
           "startTime": "08:30",
           "sopNotes": "เมล็ดกาแฟ วัตถุดิบต่างๆ",
           "frequency": "daily",
           "sortOrder": 4,
-          "isPinned": true
+          "isPinned": true,
+          "completedAt": "09:10 น.",
+          "completedBy": "ohm",
+          "completedDate": "2026-12-02"
         },
         {
           "id": "sop-1795111691106",
@@ -4720,7 +4732,7 @@
           "frequency": "daily"
         }
       ],
-      "updatedAt": "2026-12-02T02:10:39.488Z"
+      "updatedAt": "2026-12-02T02:10:46.322Z"
     }
   },
   "attendanceRecords": [
