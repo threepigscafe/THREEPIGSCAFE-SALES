@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:18:45.380Z",
+  "updatedAt": "2026-12-02T02:18:49.476Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-12-02",
@@ -532,12 +532,15 @@
       "id": "sop-1795112026410",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "ทำความสะอาดโต๊ะวางขวด ชั้นวางแก้ว และจัดวางให้เรียบร้อยให้เป็นระเบียบ",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:50 น.",
       "startTime": "08:50",
       "frequency": "daily",
-      "sortOrder": 15
+      "sortOrder": 15,
+      "completedAt": "09:18 น.",
+      "completedBy": "ohm",
+      "completedDate": "2026-12-02"
     },
     {
       "id": "sop-1795112061326",
@@ -4500,7 +4503,7 @@
     "2026-12-02": {
       "date": "2026-12-02",
       "totalTasks": 21,
-      "completedTasks": 14,
+      "completedTasks": 15,
       "isFullyCompleted": false,
       "items": [
         {
@@ -4684,12 +4687,15 @@
           "id": "sop-1795112026410",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "ทำความสะอาดโต๊ะวางขวด ชั้นวางแก้ว และจัดวางให้เรียบร้อยให้เป็นระเบียบ",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:50 น.",
           "startTime": "08:50",
           "frequency": "daily",
-          "sortOrder": 15
+          "sortOrder": 15,
+          "completedAt": "09:18 น.",
+          "completedBy": "ohm",
+          "completedDate": "2026-12-02"
         },
         {
           "id": "sop-1795112061326",
@@ -4792,7 +4798,7 @@
           "frequency": "daily"
         }
       ],
-      "updatedAt": "2026-12-02T02:18:44.294Z"
+      "updatedAt": "2026-12-02T02:18:44.719Z"
     }
   },
   "attendanceRecords": [
