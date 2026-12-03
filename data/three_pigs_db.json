@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:24:53.519Z",
+  "updatedAt": "2026-12-03T02:24:57.791Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-12-03",
@@ -370,14 +370,17 @@
       "id": "sop-1795110756199",
       "category": "เปิดร้าน (Opening)",
       "task": "เปิดเครื่องชงกาแฟ พร้อมขายก่อน 09.00",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:30 น.",
       "startTime": "08:30",
       "frequency": "daily",
       "sopNotes": "เปิดเครื่องชงกาแฟ วอร์มเครื่อง เทสกาแฟ",
       "sortOrder": 3,
-      "isPinned": true
+      "isPinned": true,
+      "completedAt": "09:24 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-12-03"
     },
     {
       "id": "sop-1795110805849",
@@ -456,27 +459,33 @@
       "id": "sop-1795111609276",
       "category": "เปิดร้าน (Opening)",
       "task": "จัดเตรียมอุปกรณ์สำหรับจัดเตรียมอุปกรณ์สำหรับการขายให้เรียบร้อย",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:30 น.",
       "startTime": "08:30",
       "frequency": "daily",
       "sopNotes": "เมล็ดกาแฟ วัตถุดิบต่างๆ",
       "sortOrder": 4,
-      "isPinned": true
+      "isPinned": true,
+      "completedAt": "09:24 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-12-03"
     },
     {
       "id": "sop-1795111691106",
       "category": "บริการ & เตรียมสต็อก (Service & Stock)",
       "task": "เช็กสต๊อก",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:30 น.",
       "startTime": "08:30",
       "frequency": "daily",
       "sopNotes": "สินค้าหรือวัตถุดิบอันไหนขาดให้แจ้ง",
       "sortOrder": 5,
-      "isPinned": true
+      "isPinned": true,
+      "completedAt": "09:24 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-12-03"
     },
     {
       "id": "sop-1795111804593",
@@ -4821,7 +4830,7 @@
     "2026-12-03": {
       "date": "2026-12-03",
       "totalTasks": 21,
-      "completedTasks": 15,
+      "completedTasks": 18,
       "isFullyCompleted": false,
       "items": [
         {
@@ -4843,14 +4852,17 @@
           "id": "sop-1795110756199",
           "category": "เปิดร้าน (Opening)",
           "task": "เปิดเครื่องชงกาแฟ พร้อมขายก่อน 09.00",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:30 น.",
           "startTime": "08:30",
           "sopNotes": "เปิดเครื่องชงกาแฟ วอร์มเครื่อง เทสกาแฟ",
           "frequency": "daily",
           "sortOrder": 3,
-          "isPinned": true
+          "isPinned": true,
+          "completedAt": "09:24 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-12-03"
         },
         {
           "id": "sop-1795110805849",
@@ -4929,27 +4941,33 @@
           "id": "sop-1795111609276",
           "category": "เปิดร้าน (Opening)",
           "task": "จัดเตรียมอุปกรณ์สำหรับจัดเตรียมอุปกรณ์สำหรับการขายให้เรียบร้อย",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:30 น.",
           "startTime": "08:30",
           "sopNotes": "เมล็ดกาแฟ วัตถุดิบต่างๆ",
           "frequency": "daily",
           "sortOrder": 4,
-          "isPinned": true
+          "isPinned": true,
+          "completedAt": "09:24 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-12-03"
         },
         {
           "id": "sop-1795111691106",
           "category": "บริการ & เตรียมสต็อก (Service & Stock)",
           "task": "เช็กสต๊อก",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:30 น.",
           "startTime": "08:30",
           "sopNotes": "สินค้าหรือวัตถุดิบอันไหนขาดให้แจ้ง",
           "frequency": "daily",
           "sortOrder": 5,
-          "isPinned": true
+          "isPinned": true,
+          "completedAt": "09:24 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-12-03"
         },
         {
           "id": "sop-1795111804593",
@@ -5116,7 +5134,7 @@
           "completedDate": "2026-12-03"
         }
       ],
-      "updatedAt": "2026-12-03T02:24:52.835Z"
+      "updatedAt": "2026-12-03T02:24:56.596Z"
     }
   },
   "attendanceRecords": [
