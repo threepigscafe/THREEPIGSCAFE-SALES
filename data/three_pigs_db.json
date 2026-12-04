@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:13:57.076Z",
+  "updatedAt": "2026-12-04T02:14:02.250Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-12-04",
@@ -438,13 +438,16 @@
       "id": "sop-1795111561664",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "ทำความสะอาดหน้าร้าน",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:40 น.",
       "startTime": "08:40",
       "frequency": "daily",
       "sopNotes": "ใช้ไม้กวาดดอกหญ้า และใช้ผ้าขี้ริ้วสำหรับและใช้ผ้าขี้ริ้วสำหรับไว้ถูหน้าร้าน",
-      "sortOrder": 11
+      "sortOrder": 11,
+      "completedAt": "09:14 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-12-04"
     },
     {
       "id": "sop-1795111609276",
@@ -5109,7 +5112,7 @@
     "2026-12-04": {
       "date": "2026-12-04",
       "totalTasks": 21,
-      "completedTasks": 7,
+      "completedTasks": 8,
       "isFullyCompleted": false,
       "items": [
         {
@@ -5199,13 +5202,16 @@
           "id": "sop-1795111561664",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "ทำความสะอาดหน้าร้าน",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:40 น.",
           "startTime": "08:40",
           "sopNotes": "ใช้ไม้กวาดดอกหญ้า และใช้ผ้าขี้ริ้วสำหรับและใช้ผ้าขี้ริ้วสำหรับไว้ถูหน้าร้าน",
           "frequency": "daily",
-          "sortOrder": 11
+          "sortOrder": 11,
+          "completedAt": "09:14 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-12-04"
         },
         {
           "id": "sop-1795111609276",
@@ -5380,7 +5386,7 @@
           "frequency": "daily"
         }
       ],
-      "updatedAt": "2026-12-04T02:13:54.689Z"
+      "updatedAt": "2026-12-04T02:14:01.667Z"
     }
   },
   "attendanceRecords": [
