@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:33:38.369Z",
+  "updatedAt": "2026-12-04T01:54:14.576Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-12-04",
@@ -355,13 +355,16 @@
       "id": "sop-1795110668398",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "เช็ดทำความสะอาดโต๊ะ เก้าอี้",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:40 น.",
       "startTime": "08:40",
       "frequency": "daily",
       "sopNotes": "เช็ดทำความสะอาดโต๊ะ เก้าอี้ทุกโซนในร้าน",
-      "sortOrder": 6
+      "sortOrder": 6,
+      "completedAt": "08:54 น.",
+      "completedBy": "ohm",
+      "completedDate": "2026-12-04"
     },
     {
       "id": "sop-1795110756199",
@@ -5088,20 +5091,23 @@
     "2026-12-04": {
       "date": "2026-12-04",
       "totalTasks": 21,
-      "completedTasks": 0,
+      "completedTasks": 1,
       "isFullyCompleted": false,
       "items": [
         {
           "id": "sop-1795110668398",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "เช็ดทำความสะอาดโต๊ะ เก้าอี้",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:40 น.",
           "startTime": "08:40",
           "sopNotes": "เช็ดทำความสะอาดโต๊ะ เก้าอี้ทุกโซนในร้าน",
           "frequency": "daily",
-          "sortOrder": 6
+          "sortOrder": 6,
+          "completedAt": "08:54 น.",
+          "completedBy": "ohm",
+          "completedDate": "2026-12-04"
         },
         {
           "id": "sop-1795110756199",
@@ -5338,7 +5344,7 @@
           "frequency": "daily"
         }
       ],
-      "updatedAt": "2026-12-04T01:26:46.040Z"
+      "updatedAt": "2026-12-04T01:54:10.338Z"
     }
   },
   "attendanceRecords": [
