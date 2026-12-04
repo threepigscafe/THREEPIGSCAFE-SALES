@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:15:26.735Z",
+  "updatedAt": "2026-12-04T02:15:30.493Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-12-04",
@@ -386,23 +386,29 @@
       "id": "sop-1795110805849",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "เช็ดกระจกบานหน้าร้าน",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:40 น.",
       "startTime": "08:40",
       "frequency": "daily",
-      "sortOrder": 7
+      "sortOrder": 7,
+      "completedAt": "09:15 น.",
+      "completedBy": "ohm",
+      "completedDate": "2026-12-04"
     },
     {
       "id": "sop-1795110864356",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "เช็ดกระจกหลังร้าน (ทางไปห้องน้ำ)",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:40 น.",
       "startTime": "08:40",
       "frequency": "daily",
-      "sortOrder": 8
+      "sortOrder": 8,
+      "completedAt": "09:15 น.",
+      "completedBy": "ohm",
+      "completedDate": "2026-12-04"
     },
     {
       "id": "sop-1795111431958",
@@ -5136,7 +5142,7 @@
     "2026-12-04": {
       "date": "2026-12-04",
       "totalTasks": 21,
-      "completedTasks": 16,
+      "completedTasks": 18,
       "isFullyCompleted": false,
       "items": [
         {
@@ -5174,23 +5180,29 @@
           "id": "sop-1795110805849",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "เช็ดกระจกบานหน้าร้าน",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:40 น.",
           "startTime": "08:40",
           "frequency": "daily",
-          "sortOrder": 7
+          "sortOrder": 7,
+          "completedAt": "09:15 น.",
+          "completedBy": "ohm",
+          "completedDate": "2026-12-04"
         },
         {
           "id": "sop-1795110864356",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "เช็ดกระจกหลังร้าน (ทางไปห้องน้ำ)",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:40 น.",
           "startTime": "08:40",
           "frequency": "daily",
-          "sortOrder": 8
+          "sortOrder": 8,
+          "completedAt": "09:15 น.",
+          "completedBy": "ohm",
+          "completedDate": "2026-12-04"
         },
         {
           "id": "sop-1795111431958",
@@ -5434,7 +5446,7 @@
           "completedDate": "2026-12-04"
         }
       ],
-      "updatedAt": "2026-12-04T02:15:25.847Z"
+      "updatedAt": "2026-12-04T02:15:27.696Z"
     }
   },
   "attendanceRecords": [
