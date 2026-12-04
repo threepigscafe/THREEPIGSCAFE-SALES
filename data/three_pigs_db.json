@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:13:48.607Z",
+  "updatedAt": "2026-12-04T02:13:52.553Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-12-04",
@@ -460,14 +460,17 @@
       "id": "sop-1795111691106",
       "category": "บริการ & เตรียมสต็อก (Service & Stock)",
       "task": "เช็กสต๊อก",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:30 น.",
       "startTime": "08:30",
       "frequency": "daily",
       "sopNotes": "สินค้าหรือวัตถุดิบอันไหนขาดให้แจ้ง",
       "sortOrder": 5,
-      "isPinned": true
+      "isPinned": true,
+      "completedAt": "09:13 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-12-04"
     },
     {
       "id": "sop-1795111804593",
@@ -5097,7 +5100,7 @@
     "2026-12-04": {
       "date": "2026-12-04",
       "totalTasks": 21,
-      "completedTasks": 3,
+      "completedTasks": 4,
       "isFullyCompleted": false,
       "items": [
         {
@@ -5209,14 +5212,17 @@
           "id": "sop-1795111691106",
           "category": "บริการ & เตรียมสต็อก (Service & Stock)",
           "task": "เช็กสต๊อก",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:30 น.",
           "startTime": "08:30",
           "sopNotes": "สินค้าหรือวัตถุดิบอันไหนขาดให้แจ้ง",
           "frequency": "daily",
           "sortOrder": 5,
-          "isPinned": true
+          "isPinned": true,
+          "completedAt": "09:13 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-12-04"
         },
         {
           "id": "sop-1795111804593",
@@ -5356,7 +5362,7 @@
           "frequency": "daily"
         }
       ],
-      "updatedAt": "2026-12-04T01:54:17.435Z"
+      "updatedAt": "2026-12-04T02:13:48.597Z"
     }
   },
   "attendanceRecords": [
