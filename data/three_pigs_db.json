@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:14:59.502Z",
+  "updatedAt": "2026-12-05T02:15:04.515Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-12-05",
@@ -546,23 +546,29 @@
       "id": "sop-1795112061326",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "ทำความสะอาดอ่างล้างจาน",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:50 น.",
       "startTime": "08:50",
       "frequency": "daily",
-      "sortOrder": 16
+      "sortOrder": 16,
+      "completedAt": "09:14 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-12-05"
     },
     {
       "id": "sop-1795112103263",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "ตรวจเช็กความสะอาดชั้นวางแก้วที่ล้างแล้วและจัดเรียงให้เป็นระเบียบเรียบร้อย",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:50 น.",
       "startTime": "08:50",
       "frequency": "daily",
-      "sortOrder": 17
+      "sortOrder": 17,
+      "completedAt": "09:15 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-12-05"
     },
     {
       "id": "sop-1795112152627",
@@ -582,13 +588,16 @@
       "id": "sop-1795112207621",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "ทำความสะอาดห้องน้ำ",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:50 น.",
       "startTime": "08:50",
       "frequency": "daily",
       "sopNotes": "ขัดพื้นและโถส้วมและกำแพง",
-      "sortOrder": 18
+      "sortOrder": 18,
+      "completedAt": "09:15 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-12-05"
     },
     {
       "id": "sop-1795112279099",
@@ -643,11 +652,14 @@
       "id": "sop-1795190591997",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "ทำความสะอาดห้องน้ำ",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:30 น.",
       "startTime": "08:30",
-      "frequency": "daily"
+      "frequency": "daily",
+      "completedAt": "09:15 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-12-05"
     }
   ],
   "sopCategories": [
@@ -5445,7 +5457,7 @@
     "2026-12-05": {
       "date": "2026-12-05",
       "totalTasks": 21,
-      "completedTasks": 13,
+      "completedTasks": 17,
       "isFullyCompleted": false,
       "items": [
         {
@@ -5643,23 +5655,29 @@
           "id": "sop-1795112061326",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "ทำความสะอาดอ่างล้างจาน",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:50 น.",
           "startTime": "08:50",
           "frequency": "daily",
-          "sortOrder": 16
+          "sortOrder": 16,
+          "completedAt": "09:14 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-12-05"
         },
         {
           "id": "sop-1795112103263",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "ตรวจเช็กความสะอาดชั้นวางแก้วที่ล้างแล้วและจัดเรียงให้เป็นระเบียบเรียบร้อย",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:50 น.",
           "startTime": "08:50",
           "frequency": "daily",
-          "sortOrder": 17
+          "sortOrder": 17,
+          "completedAt": "09:15 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-12-05"
         },
         {
           "id": "sop-1795112152627",
@@ -5679,13 +5697,16 @@
           "id": "sop-1795112207621",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "ทำความสะอาดห้องน้ำ",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:50 น.",
           "startTime": "08:50",
           "sopNotes": "ขัดพื้นและโถส้วมและกำแพง",
           "frequency": "daily",
-          "sortOrder": 18
+          "sortOrder": 18,
+          "completedAt": "09:15 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-12-05"
         },
         {
           "id": "sop-1795112279099",
@@ -5727,14 +5748,17 @@
           "id": "sop-1795190591997",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "ทำความสะอาดห้องน้ำ",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:30 น.",
           "startTime": "08:30",
-          "frequency": "daily"
+          "frequency": "daily",
+          "completedAt": "09:15 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-12-05"
         }
       ],
-      "updatedAt": "2026-12-05T02:14:58.335Z"
+      "updatedAt": "2026-12-05T02:15:03.115Z"
     }
   },
   "attendanceRecords": [
