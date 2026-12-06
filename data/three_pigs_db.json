@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T02:24:38.812Z",
+  "updatedAt": "2026-12-06T02:24:44.482Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-12-06",
@@ -510,14 +510,17 @@
       "id": "sop-1795111947851",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "ทำความสะอาดเครื่องกาแฟเครื่องบดกาแฟ",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:45 น.",
       "startTime": "08:45",
       "frequency": "daily",
       "sopNotes": "เน้นบริเวณตัวเครื่องและตามซอกต่างๆรวมถึงใต้เครื่องและรอบๆเครื่อง",
       "sortOrder": 0,
-      "isPinned": true
+      "isPinned": true,
+      "completedAt": "09:24 น.",
+      "completedBy": "ohm",
+      "completedDate": "2026-12-06"
     },
     {
       "id": "sop-1795112026410",
@@ -5760,7 +5763,7 @@
     "2026-12-06": {
       "date": "2026-12-06",
       "totalTasks": 21,
-      "completedTasks": 12,
+      "completedTasks": 13,
       "isFullyCompleted": false,
       "items": [
         {
@@ -5922,14 +5925,17 @@
           "id": "sop-1795111947851",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "ทำความสะอาดเครื่องกาแฟเครื่องบดกาแฟ",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:45 น.",
           "startTime": "08:45",
           "sopNotes": "เน้นบริเวณตัวเครื่องและตามซอกต่างๆรวมถึงใต้เครื่องและรอบๆเครื่อง",
           "frequency": "daily",
           "sortOrder": 0,
-          "isPinned": true
+          "isPinned": true,
+          "completedAt": "09:24 น.",
+          "completedBy": "ohm",
+          "completedDate": "2026-12-06"
         },
         {
           "id": "sop-1795112026410",
@@ -6046,7 +6052,7 @@
           "frequency": "daily"
         }
       ],
-      "updatedAt": "2026-12-06T02:24:37.921Z"
+      "updatedAt": "2026-12-06T02:24:41.325Z"
     }
   },
   "attendanceRecords": [
