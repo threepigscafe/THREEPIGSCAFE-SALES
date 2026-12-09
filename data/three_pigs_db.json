@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:02:08.769Z",
+  "updatedAt": "2026-12-09T02:02:13.130Z",
   "version": "1.0",
   "cafe": "Three Pigs Cafe - พนัสนิคม",
   "sopActiveDate": "2026-12-09",
@@ -549,23 +549,29 @@
       "id": "sop-1795112061326",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "ทำความสะอาดอ่างล้างจาน",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:50 น.",
       "startTime": "08:50",
       "frequency": "daily",
-      "sortOrder": 16
+      "sortOrder": 16,
+      "completedAt": "09:02 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-12-09"
     },
     {
       "id": "sop-1795112103263",
       "category": "ดูแลความสะอาด (Sanitation)",
       "task": "ตรวจเช็กความสะอาดชั้นวางแก้วที่ล้างแล้วและจัดเรียงให้เป็นระเบียบเรียบร้อย",
-      "completed": false,
+      "completed": true,
       "assignedTo": "ทุกคนในกะ",
       "timeSlot": "08:50 น.",
       "startTime": "08:50",
       "frequency": "daily",
-      "sortOrder": 17
+      "sortOrder": 17,
+      "completedAt": "09:02 น.",
+      "completedBy": "Mint",
+      "completedDate": "2026-12-09"
     },
     {
       "id": "sop-1795112152627",
@@ -6699,7 +6705,7 @@
     "2026-12-09": {
       "date": "2026-12-09",
       "totalTasks": 21,
-      "completedTasks": 14,
+      "completedTasks": 16,
       "isFullyCompleted": false,
       "items": [
         {
@@ -6900,23 +6906,29 @@
           "id": "sop-1795112061326",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "ทำความสะอาดอ่างล้างจาน",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:50 น.",
           "startTime": "08:50",
           "frequency": "daily",
-          "sortOrder": 16
+          "sortOrder": 16,
+          "completedAt": "09:02 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-12-09"
         },
         {
           "id": "sop-1795112103263",
           "category": "ดูแลความสะอาด (Sanitation)",
           "task": "ตรวจเช็กความสะอาดชั้นวางแก้วที่ล้างแล้วและจัดเรียงให้เป็นระเบียบเรียบร้อย",
-          "completed": false,
+          "completed": true,
           "assignedTo": "ทุกคนในกะ",
           "timeSlot": "08:50 น.",
           "startTime": "08:50",
           "frequency": "daily",
-          "sortOrder": 17
+          "sortOrder": 17,
+          "completedAt": "09:02 น.",
+          "completedBy": "Mint",
+          "completedDate": "2026-12-09"
         },
         {
           "id": "sop-1795112152627",
@@ -6991,7 +7003,7 @@
           "frequency": "daily"
         }
       ],
-      "updatedAt": "2026-12-09T02:02:07.631Z"
+      "updatedAt": "2026-12-09T02:02:09.785Z"
     }
   },
   "attendanceRecords": [
